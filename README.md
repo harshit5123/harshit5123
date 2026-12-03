@@ -83,7 +83,7 @@
 ## 🌟 Featured Projects
 
 
-### 📄 [AI Resume Analyzer](#) · [🔗 Live Demo](https://ai-resume-analyser-beta-seven.vercel.app/dashboard)
+### 📄 [AI Resume Analyzer](#) · [🔗 Live Demo](https://ai-resume-analyser-beta-seven.vercel.app/)
 `React.js` `Node.js` `Express.js` `MongoDB` `OpenAI API`
 - Full-stack AI app with PDF/DOCX parsing and real-time ATS scoring via custom NLP pipelines — cut manual screening effort by **60%**
 - Semantic matching engine using token-frequency modeling & cosine similarity — **85%+ accuracy** in resume-to-JD alignment
