@@ -82,25 +82,19 @@
 
 ## 🌟 Featured Projects
 
-### 🚚 [SmartRoute — Delivery Routing & ETA Prediction](#)
-`FastAPI` `React` `PostgreSQL` `Docker` `OSMnx` `NetworkX`
-- Dockerized logistics platform implementing **Dijkstra's Shortest Path** and the **Traveling Salesman Problem** to cut multi-stop route distance by **22%**
-- Trained a **Random Forest** model on distance, traffic, and weather features — **90% accurate** ETA predictions
-- Built a capacity-aware, real-time vehicle-assignment engine with **12+ REST endpoints** and a live React dashboard
 
-### 📄 [AI Resume Analyzer](#) · [🔗 Live Demo](#)
+### 📄 [AI Resume Analyzer](#) · [🔗 Live Demo](https://ai-resume-analyser-beta-seven.vercel.app/dashboard)
 `React.js` `Node.js` `Express.js` `MongoDB` `OpenAI API`
 - Full-stack AI app with PDF/DOCX parsing and real-time ATS scoring via custom NLP pipelines — cut manual screening effort by **60%**
 - Semantic matching engine using token-frequency modeling & cosine similarity — **85%+ accuracy** in resume-to-JD alignment
 - JWT-secured Express backend with optimized MongoDB aggregations — **45% lower latency**, scaled to **100+ concurrent users**
 
-### 🎟️ [Eventora — Event Booking Platform](#)
+### 🎟️ [Eventora — Event Booking Platform](https://eventora-omega-six.vercel.app/)
 `MERN` `Razorpay` `JWT` `Nodemailer`
 - Full-stack MERN platform serving **1,000+ users** with OTP-based auth and role-based access control
 - Integrated **Razorpay** with HMAC-SHA256 signature verification across **500+** simulated transactions
 - Admin dashboard for bookings, revenue tracking, and real-time seat allocation across **100+** concurrent requests
 
-> 💡 *Replace the `#` links above with your actual GitHub repo / demo URLs.*
 
 <br/>
 
